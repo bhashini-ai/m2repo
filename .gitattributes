@@ -1,0 +1,2 @@
+# Keep OCR_Model POMs byte-identical to the source project on every checkout.
+/org/iisc/mile/ocr/OCR_Model/*/OCR_Model-*.pom text eol=lf
